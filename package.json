@@ -1,0 +1,42 @@
+{
+  "name": "desktop-disguise",
+  "version": "0.1.0",
+  "description": "把文件夹伪装进桌面壁纸的跨平台整活工具：拖拽布局、批量替换图标、一键应用与恢复",
+  "main": "main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "keywords": [
+    "desktop",
+    "customization",
+    "escape-room",
+    "folder-icon",
+    "wallpaper",
+    "prank"
+  ],
+  "license": "MIT",
+  "author": "desktop-disguise contributors",
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.desktopdisguise.app",
+    "productName": "Desktop Disguise",
+    "files": [
+      "main/**/*",
+      "renderer/**/*",
+      "assets/**/*",
+      "schemes/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    }
+  }
+}

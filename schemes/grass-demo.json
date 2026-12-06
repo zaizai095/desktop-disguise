@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "name": "草地捉迷藏（示例）",
+  "wallpaper": "assets/wallpapers/grass.jpg",
+  "items": [
+    {
+      "id": "item-1",
+      "label": "小屋",
+      "icon": "assets/icons/grass-house.png",
+      "x": 0.24,
+      "y": 0.34,
+      "scale": 1,
+      "rotation": 0,
+      "folderName": "小屋",
+      "clue": "远处的小木屋，线索藏在门廊下。",
+      "hidden": true
+    },
+    {
+      "id": "item-2",
+      "label": "野花",
+      "icon": "assets/icons/grass-flower.png",
+      "x": 0.72,
+      "y": 0.58,
+      "scale": 0.85,
+      "rotation": -6,
+      "folderName": "野花",
+      "clue": "草丛里唯一一朵黄色野花。",
+      "hidden": true
+    },
+    {
+      "id": "item-3",
+      "label": "蝴蝶",
+      "icon": "assets/icons/grass-butterfly.png",
+      "x": 0.55,
+      "y": 0.26,
+      "scale": 0.8,
+      "rotation": 8,
+      "folderName": "蝴蝶",
+      "clue": "停在半空的蝴蝶，翅膀上有纹路。",
+      "hidden": true
+    },
+    {
+      "id": "item-4",
+      "label": "蘑菇",
+      "icon": "assets/icons/grass-mushroom.png",
+      "x": 0.38,
+      "y": 0.7,
+      "scale": 0.9,
+      "rotation": 0,
+      "folderName": "蘑菇",
+      "clue": "红伞白点的蘑菇，别去摘它。",
+      "hidden": true
+    }
+  ]
+}

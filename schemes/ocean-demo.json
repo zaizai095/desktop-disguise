@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "name": "海底寻宝（示例）",
+  "wallpaper": "assets/wallpapers/ocean.jpg",
+  "items": [
+    {
+      "id": "item-1",
+      "label": "热带鱼",
+      "icon": "assets/icons/ocean-fish.png",
+      "x": 0.3,
+      "y": 0.4,
+      "scale": 1,
+      "rotation": 0,
+      "folderName": "热带鱼",
+      "clue": "橙蓝条纹的小鱼，藏在水草边。",
+      "hidden": true
+    },
+    {
+      "id": "item-2",
+      "label": "贝壳",
+      "icon": "assets/icons/ocean-shell.png",
+      "x": 0.66,
+      "y": 0.62,
+      "scale": 0.9,
+      "rotation": -10,
+      "folderName": "贝壳",
+      "clue": "粉色扇贝壳，里面有一颗珍珠。",
+      "hidden": true
+    },
+    {
+      "id": "item-3",
+      "label": "海星",
+      "icon": "assets/icons/ocean-starfish.png",
+      "x": 0.5,
+      "y": 0.24,
+      "scale": 0.85,
+      "rotation": 12,
+      "folderName": "海星",
+      "clue": "五角海星，静静趴在沙地上。",
+      "hidden": true
+    },
+    {
+      "id": "item-4",
+      "label": "珊瑚",
+      "icon": "assets/icons/ocean-coral.png",
+      "x": 0.8,
+      "y": 0.34,
+      "scale": 0.9,
+      "rotation": 0,
+      "folderName": "珊瑚",
+      "clue": "一丛粉色珊瑚，枝桠指向出口。",
+      "hidden": true
+    }
+  ]
+}

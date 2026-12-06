@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "name": "雪山脚印（示例）",
+  "wallpaper": "assets/wallpapers/snow.jpg",
+  "items": [
+    {
+      "id": "item-1",
+      "label": "雪人",
+      "icon": "assets/icons/snow-snowman.png",
+      "x": 0.32,
+      "y": 0.46,
+      "scale": 1,
+      "rotation": 0,
+      "folderName": "雪人",
+      "clue": "戴红围巾的雪人，鼻子是胡萝卜。",
+      "hidden": true
+    },
+    {
+      "id": "item-2",
+      "label": "雪松",
+      "icon": "assets/icons/snow-pine.png",
+      "x": 0.7,
+      "y": 0.3,
+      "scale": 0.95,
+      "rotation": 0,
+      "folderName": "雪松",
+      "clue": "覆雪的小松树，树干旁有记号。",
+      "hidden": true
+    },
+    {
+      "id": "item-3",
+      "label": "雪花",
+      "icon": "assets/icons/snow-flake.png",
+      "x": 0.55,
+      "y": 0.68,
+      "scale": 0.8,
+      "rotation": 5,
+      "folderName": "雪花",
+      "clue": "一枚六角冰晶，落在雪地上。",
+      "hidden": true
+    },
+    {
+      "id": "item-4",
+      "label": "脚印",
+      "icon": "assets/icons/snow-footprint.png",
+      "x": 0.2,
+      "y": 0.62,
+      "scale": 0.85,
+      "rotation": -15,
+      "folderName": "脚印",
+      "clue": "一串靴印，通向密林深处。",
+      "hidden": true
+    }
+  ]
+}

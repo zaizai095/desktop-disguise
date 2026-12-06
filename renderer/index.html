@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Desktop Disguise · 桌面伪装整活工具</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🕶️ Desktop Disguise</div>
+    <input id="scheme-name" class="scheme-name" type="text" placeholder="方案名称" />
+    <div class="spacer"></div>
+    <button id="btn-new" class="btn">新建</button>
+    <button id="btn-import" class="btn">导入方案</button>
+    <button id="btn-export" class="btn">导出方案</button>
+    <button id="btn-clear" class="btn">清空画布</button>
+    <button id="btn-apply" class="btn primary">一键应用到桌面</button>
+    <button id="btn-restore" class="btn danger">恢复默认</button>
+  </header>
+
+  <main class="layout">
+    <aside class="panel left">
+      <h3>壁纸</h3>
+      <button id="btn-upload-wallpaper" class="btn small">上传壁纸</button>
+      <div id="wallpaper-list" class="thumb-grid"></div>
+
+      <h3>伪装图标</h3>
+      <button id="btn-upload-icon" class="btn small">上传图标</button>
+      <div id="icon-list" class="thumb-grid"></div>
+      <p class="hint">点击图标即可在画布中添加一个伪装文件夹</p>
+    </aside>
+
+    <section class="stage-wrap">
+      <div id="canvas" class="canvas">
+        <div id="canvas-empty" class="empty">从左侧选择一张壁纸开始</div>
+      </div>
+      <div id="status" class="status">就绪</div>
+    </section>
+
+    <aside class="panel right">
+      <h3>选中属性</h3>
+      <div id="prop-empty" class="hint">在画布中点击一个伪装物进行编辑</div>
+      <div id="prop-form" class="prop-form" hidden>
+        <label>显示名称
+          <input id="p-label" type="text" />
+        </label>
+        <label>文件夹名
+          <input id="p-folder" type="text" />
+        </label>
+        <label>缩放
+          <input id="p-scale" type="range" min="0.3" max="3" step="0.05" />
+        </label>
+        <label>旋转
+          <input id="p-rotation" type="range" min="-180" max="180" step="1" />
+        </label>
+        <label>线索内容
+          <textarea id="p-clue" rows="4" placeholder="点开文件夹后看到的提示文字"></textarea>
+        </label>
+        <label class="row">
+          <input id="p-hidden" type="checkbox" /> 隐藏在背景中
+        </label>
+        <button id="btn-delete" class="btn danger small">删除该伪装物</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

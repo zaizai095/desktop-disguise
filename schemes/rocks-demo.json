@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "石头防盗系统（示例）",
+  "wallpaper": "assets/wallpapers/rocks.jpg",
+  "items": [
+    {
+      "id": "item-1",
+      "label": "化石",
+      "icon": "assets/icons/fossil-skull.png",
+      "x": 0.3,
+      "y": 0.42,
+      "scale": 1,
+      "rotation": -8,
+      "folderName": "化石",
+      "clue": "恐龙头骨，需要上交博物馆。",
+      "hidden": true
+    },
+    {
+      "id": "item-2",
+      "label": "矿石",
+      "icon": "assets/icons/crystal.png",
+      "x": 0.68,
+      "y": 0.28,
+      "scale": 0.9,
+      "rotation": 6,
+      "folderName": "矿石",
+      "clue": "紫蓝色晶体，藏在碎石堆里。",
+      "hidden": true
+    },
+    {
+      "id": "item-3",
+      "label": "灰岩",
+      "icon": "assets/icons/stone-gray.png",
+      "x": 0.5,
+      "y": 0.66,
+      "scale": 0.85,
+      "rotation": 0,
+      "folderName": "灰岩",
+      "clue": "一块普通的灰色岩石。",
+      "hidden": true
+    }
+  ]
+}
